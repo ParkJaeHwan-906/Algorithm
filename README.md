@@ -18,9 +18,10 @@
 | 10 | Design Linked List | [LEETCODE](https://leetcode.com/problems/design-linked-list/) |
 | 11 | Implement Queue using Stacks | [LEETCODE](https://leetcode.com/problems/implement-queue-using-stacks/) |
 | 12 | Implement Stack using Queues | [LEETCODE](https://leetcode.com/problems/implement-stack-using-queues/) |
-| 13 | 다리 만들기 | [BOJ 2146](https://www.acmicpc.net/problem/2146) |
-| 14 | 수열과 쿼리 17 | [BOJ 14438](https://www.acmicpc.net/problem/14438) |
-| 15 | 수들 중 최솟값 최대화하기 | [CODETREE](https://www.codetree.ai/trails/complete/curated-cards/test-maximin-of-numbers/description) |
+| 13 | 민준이와 마산 그리고 건우 | [BOJ 18223](https://www.acmicpc.net/problem/18223) |
+| 14 | 다리 만들기 | [BOJ 2146](https://www.acmicpc.net/problem/2146) |
+| 15 | 수열과 쿼리 17 | [BOJ 14438](https://www.acmicpc.net/problem/14438) |
+| 16 | 수들 중 최솟값 최대화하기 | [CODETREE](https://www.codetree.ai/trails/complete/curated-cards/test-maximin-of-numbers/description) |
 
 ### SQL
 
