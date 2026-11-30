@@ -2,26 +2,10 @@
 
 ## 📅 11월 문제 목록
 
-### ✅ 4주차
+### ✅ 5주차
 
 | 번호 | 문제 이름 | 링크 |
 |------|-----------|------|
-| 1 | 카드 정렬하기 | [BOJ 1715](https://www.acmicpc.net/problem/1715) |
-| 2 | Rotate Array | [LEETCODE](https://leetcode.com/problems/rotate-array/) |
-| 3 | 전구와 스위치 | [BOJ 2138](https://www.acmicpc.net/problem/2138) |
-| 4 | 골목 대장 호석 - 효율성 2 | [BOJ 20183](https://www.acmicpc.net/problem/20183) |
-| 5 | 가로등 설치 | [CODETREE](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/street-light-installation/description) |
-| 6 | 닭싸움 팀 정하기 | [BOJ 1765](https://www.acmicpc.net/problem/1765) |
-| 7 | 감소하는 수 | [BOJ 1038](https://www.acmicpc.net/problem/1038) |
-| 8 | 게리맨더링 | [BOJ 17471](https://www.acmicpc.net/problem/17471) |
-| 9 | Design Circular Queue | [LEETCODE](https://leetcode.com/problems/design-circular-queue/) |
-| 10 | Design Linked List | [LEETCODE](https://leetcode.com/problems/design-linked-list/) |
-| 11 | Implement Queue using Stacks | [LEETCODE](https://leetcode.com/problems/implement-queue-using-stacks/) |
-| 12 | Implement Stack using Queues | [LEETCODE](https://leetcode.com/problems/implement-stack-using-queues/) |
-| 13 | 민준이와 마산 그리고 건우 | [BOJ 18223](https://www.acmicpc.net/problem/18223) |
-| 14 | 다리 만들기 | [BOJ 2146](https://www.acmicpc.net/problem/2146) |
-| 15 | 수열과 쿼리 17 | [BOJ 14438](https://www.acmicpc.net/problem/14438) |
-| 16 | 수들 중 최솟값 최대화하기 | [CODETREE](https://www.codetree.ai/trails/complete/curated-cards/test-maximin-of-numbers/description) |
 
 ### SQL
 
@@ -919,6 +903,29 @@
 | 7 | Rotting Oranges | [LEETCODE](https://leetcode.com/problems/rotting-oranges/) |
 | 8 | Minimum Number of Days to Make m Bouquets | [LEETCODE](https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets/) |
 | 9 | 아이템 줍기 | [PROGRAMMERS](https://school.programmers.co.kr/learn/courses/30/lessons/87694) |
+
+---
+
+### ✅ 4주차
+
+| 번호 | 문제 이름 | 링크 |
+|------|-----------|------|
+| 1 | 카드 정렬하기 | [BOJ 1715](https://www.acmicpc.net/problem/1715) |
+| 2 | Rotate Array | [LEETCODE](https://leetcode.com/problems/rotate-array/) |
+| 3 | 전구와 스위치 | [BOJ 2138](https://www.acmicpc.net/problem/2138) |
+| 4 | 골목 대장 호석 - 효율성 2 | [BOJ 20183](https://www.acmicpc.net/problem/20183) |
+| 5 | 가로등 설치 | [CODETREE](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/street-light-installation/description) |
+| 6 | 닭싸움 팀 정하기 | [BOJ 1765](https://www.acmicpc.net/problem/1765) |
+| 7 | 감소하는 수 | [BOJ 1038](https://www.acmicpc.net/problem/1038) |
+| 8 | 게리맨더링 | [BOJ 17471](https://www.acmicpc.net/problem/17471) |
+| 9 | Design Circular Queue | [LEETCODE](https://leetcode.com/problems/design-circular-queue/) |
+| 10 | Design Linked List | [LEETCODE](https://leetcode.com/problems/design-linked-list/) |
+| 11 | Implement Queue using Stacks | [LEETCODE](https://leetcode.com/problems/implement-queue-using-stacks/) |
+| 12 | Implement Stack using Queues | [LEETCODE](https://leetcode.com/problems/implement-stack-using-queues/) |
+| 13 | 민준이와 마산 그리고 건우 | [BOJ 18223](https://www.acmicpc.net/problem/18223) |
+| 14 | 다리 만들기 | [BOJ 2146](https://www.acmicpc.net/problem/2146) |
+| 15 | 수열과 쿼리 17 | [BOJ 14438](https://www.acmicpc.net/problem/14438) |
+| 16 | 수들 중 최솟값 최대화하기 | [CODETREE](https://www.codetree.ai/trails/complete/curated-cards/test-maximin-of-numbers/description) |
 
 
 </details>
