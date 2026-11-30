@@ -7,6 +7,7 @@
 | 번호 | 문제 이름 | 링크 |
 |------|-----------|------|
 | 1 | 거울 설치 | [BOJ 2151](https://www.acmicpc.net/problem/2151) |
+| 2 | 카우버거 알바생 | [BOJ 17208](https://www.acmicpc.net/problem/17208) |
 
 ### SQL
 
