@@ -8,6 +8,9 @@
 |------|-----------|------|
 | 1 | 거울 설치 | [BOJ 2151](https://www.acmicpc.net/problem/2151) |
 | 2 | 카우버거 알바생 | [BOJ 17208](https://www.acmicpc.net/problem/17208) |
+| 3 | 나연 정렬 | [BOJ 32873](https://www.acmicpc.net/problem/32873) |
+| 4 | 외판원 순회 | [BOJ 2098](https://www.acmicpc.net/problem/2098) |
+| 5 | 그래프 탐색 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-graph-traversal/description) |
 
 ### SQL
 
