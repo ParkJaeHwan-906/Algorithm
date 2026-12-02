@@ -11,6 +11,9 @@
 | 3 | 나연 정렬 | [BOJ 32873](https://www.acmicpc.net/problem/32873) |
 | 4 | 외판원 순회 | [BOJ 2098](https://www.acmicpc.net/problem/2098) |
 | 5 | 그래프 탐색 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-graph-traversal/description) |
+| 6 | 리모컨 | [BOJ 1107](https://www.acmicpc.net/problem/1107) |
+| 7 | 회장뽑기 | [BOJ 2660](https://www.acmicpc.net/problem/2660) |
+| 8 | 두 방향 탈출 가능 여부 판별하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-determine-escapableness-with-2-ways/description) |
 
 ### SQL
 
