@@ -14,6 +14,9 @@
 | 6 | 리모컨 | [BOJ 1107](https://www.acmicpc.net/problem/1107) |
 | 7 | 회장뽑기 | [BOJ 2660](https://www.acmicpc.net/problem/2660) |
 | 8 | 두 방향 탈출 가능 여부 판별하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-determine-escapableness-with-2-ways/description) |
+| 9 | 택배 하차 | [CODETREE](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/delivery-service/description) |
+| 10 | 수열과 쿼리 15 | [BOJ 14427](https://www.acmicpc.net/problem/14427) |
+| 11 | 보물섬 | [BOJ 2589](https://www.acmicpc.net/problem/2589) |
 
 ### SQL
 
