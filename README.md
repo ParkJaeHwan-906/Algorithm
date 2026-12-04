@@ -17,6 +17,7 @@
 | 9 | 택배 하차 | [CODETREE](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/delivery-service/description) |
 | 10 | 수열과 쿼리 15 | [BOJ 14427](https://www.acmicpc.net/problem/14427) |
 | 11 | 보물섬 | [BOJ 2589](https://www.acmicpc.net/problem/2589) |
+| 12 | 트리의 지름 | [BOJ 1167](https://www.acmicpc.net/problem/1167) |
 
 ### SQL
 
