@@ -18,6 +18,7 @@
 | 10 | 수열과 쿼리 15 | [BOJ 14427](https://www.acmicpc.net/problem/14427) |
 | 11 | 보물섬 | [BOJ 2589](https://www.acmicpc.net/problem/2589) |
 | 12 | 트리의 지름 | [BOJ 1167](https://www.acmicpc.net/problem/1167) |
+| 16 | 불 | [BOJ 5427](https://www.acmicpc.net/problem/5427) |
 
 ### SQL
 
