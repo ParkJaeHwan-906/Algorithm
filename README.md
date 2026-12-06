@@ -19,6 +19,9 @@
 | 11 | 보물섬 | [BOJ 2589](https://www.acmicpc.net/problem/2589) |
 | 12 | 트리의 지름 | [BOJ 1167](https://www.acmicpc.net/problem/1167) |
 | 13 | 불 | [BOJ 5427](https://www.acmicpc.net/problem/5427) |
+| 14 | 마을 구분하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-seperate-village/description) |
+| 15 | 안전 지대 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-comfort-zone) |
+| 16 | 뿌요뿌요 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-puyo-puyo/description) |
 
 ### SQL
 
