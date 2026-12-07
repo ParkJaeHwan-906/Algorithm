@@ -1,27 +1,13 @@
 # 알고리즘 풀이
 
-## 📅 11월 문제 목록
+## 📅 12월 문제 목록
 
-### ✅ 5주차
+### ✅ 1주차
 
 | 번호 | 문제 이름 | 링크 |
 |------|-----------|------|
-| 1 | 거울 설치 | [BOJ 2151](https://www.acmicpc.net/problem/2151) |
-| 2 | 카우버거 알바생 | [BOJ 17208](https://www.acmicpc.net/problem/17208) |
-| 3 | 나연 정렬 | [BOJ 32873](https://www.acmicpc.net/problem/32873) |
-| 4 | 외판원 순회 | [BOJ 2098](https://www.acmicpc.net/problem/2098) |
-| 5 | 그래프 탐색 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-graph-traversal/description) |
-| 6 | 리모컨 | [BOJ 1107](https://www.acmicpc.net/problem/1107) |
-| 7 | 회장뽑기 | [BOJ 2660](https://www.acmicpc.net/problem/2660) |
-| 8 | 두 방향 탈출 가능 여부 판별하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-determine-escapableness-with-2-ways/description) |
-| 9 | 택배 하차 | [CODETREE](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/delivery-service/description) |
-| 10 | 수열과 쿼리 15 | [BOJ 14427](https://www.acmicpc.net/problem/14427) |
-| 11 | 보물섬 | [BOJ 2589](https://www.acmicpc.net/problem/2589) |
-| 12 | 트리의 지름 | [BOJ 1167](https://www.acmicpc.net/problem/1167) |
-| 13 | 불 | [BOJ 5427](https://www.acmicpc.net/problem/5427) |
-| 14 | 마을 구분하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-seperate-village/description) |
-| 15 | 안전 지대 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-comfort-zone) |
-| 16 | 뿌요뿌요 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-puyo-puyo/description) |
+| 1 | 불우이웃돕기 | [BOJ 1414](https://www.acmicpc.net/problem/1414) |
+| 2 | K번 최댓값으로 이동하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-move-to-max-k-times/description) |
 
 ### SQL
 
@@ -943,5 +929,29 @@
 | 15 | 수열과 쿼리 17 | [BOJ 14438](https://www.acmicpc.net/problem/14438) |
 | 16 | 수들 중 최솟값 최대화하기 | [CODETREE](https://www.codetree.ai/trails/complete/curated-cards/test-maximin-of-numbers/description) |
 
+
+
+---
+
+### ✅ 5주차
+
+| 번호 | 문제 이름 | 링크 |
+|------|-----------|------|
+| 1 | 거울 설치 | [BOJ 2151](https://www.acmicpc.net/problem/2151) |
+| 2 | 카우버거 알바생 | [BOJ 17208](https://www.acmicpc.net/problem/17208) |
+| 3 | 나연 정렬 | [BOJ 32873](https://www.acmicpc.net/problem/32873) |
+| 4 | 외판원 순회 | [BOJ 2098](https://www.acmicpc.net/problem/2098) |
+| 5 | 그래프 탐색 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-graph-traversal/description) |
+| 6 | 리모컨 | [BOJ 1107](https://www.acmicpc.net/problem/1107) |
+| 7 | 회장뽑기 | [BOJ 2660](https://www.acmicpc.net/problem/2660) |
+| 8 | 두 방향 탈출 가능 여부 판별하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-determine-escapableness-with-2-ways/description) |
+| 9 | 택배 하차 | [CODETREE](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/delivery-service/description) |
+| 10 | 수열과 쿼리 15 | [BOJ 14427](https://www.acmicpc.net/problem/14427) |
+| 11 | 보물섬 | [BOJ 2589](https://www.acmicpc.net/problem/2589) |
+| 12 | 트리의 지름 | [BOJ 1167](https://www.acmicpc.net/problem/1167) |
+| 13 | 불 | [BOJ 5427](https://www.acmicpc.net/problem/5427) |
+| 14 | 마을 구분하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-seperate-village/description) |
+| 15 | 안전 지대 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-comfort-zone) |
+| 16 | 뿌요뿌요 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-puyo-puyo/description) |
 
 </details>
