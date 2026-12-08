@@ -9,6 +9,7 @@
 | 1 | 불우이웃돕기 | [BOJ 1414](https://www.acmicpc.net/problem/1414) |
 | 2 | K번 최댓값으로 이동하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-move-to-max-k-times/description) |
 | 3 | 돌 잘 치우기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-clear-stones-well/description) |
+| 4 | 내려가기 | [BOJ 2096](https://www.acmicpc.net/problem/2096) |
 
 ### SQL
 
