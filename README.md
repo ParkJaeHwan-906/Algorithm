@@ -12,6 +12,7 @@
 | 4 | 내려가기 | [BOJ 2096](https://www.acmicpc.net/problem/2096) |
 | 5 | 세 수의 합 | [BOJ 2295](https://www.acmicpc.net/problem/2295) |
 | 6 | 빙하 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-glacier/submissions) |
+| 7 | 스도쿠 | [BOJ 2580](https://www.acmicpc.net/problem/2580) |
 
 ### SQL
 
