@@ -3,7 +3,7 @@ package dec.week1.codetree;
 import java.util.*;
 import java.io.*;
 
-public class 가중치가동일한그래프에서의BFS_박재환 {
+public class 최소경로로탈출하기_박재환 {
     public static void main(String[] args) throws IOException {
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         System.out.print(init(br));
