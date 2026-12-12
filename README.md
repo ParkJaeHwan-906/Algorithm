@@ -16,6 +16,7 @@
 | 8 | 우리는 하나 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-we-are-the-one/description) |
 | 9 | 전구 | [BOJ 2550](https://www.acmicpc.net/problem/2550) |
 | 10 | 최소 경로로 탈출하기 | [CODETREE](http://codetree.ai/ko/trails/complete/curated-cards/intro-escape-with-min-distance/introduction) |
+| 11 | 파일 합치기 3 | [BOJ 13975](https://www.acmicpc.net/problem/13975) |
 
 ### SQL
 
