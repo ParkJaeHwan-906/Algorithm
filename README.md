@@ -20,6 +20,11 @@
 | 12 | 나이트 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-knight-movements/description) |
 | 13 | 기타 레슨 | [BOJ 2343](https://www.acmicpc.net/problem/2343) |
 | 14 | 비를 피하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-stay-out-of-rain/description) |
+| 15 | 시로코와 은행털기 | [BOJ 26607](https://www.acmicpc.net/problem/26607) |
+| 16 | 장난감 조립 | [BOJ 2637](https://www.acmicpc.net/problem/2637) |
+| 17 | 휴게소 세우기 | [BOJ 1477](https://www.acmicpc.net/problem/1477) |
+| 18 | 갈 수 있는 곳들 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-places-can-go/description) |
+| 19 | 네 방향 탈출 가능 여부 판별하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-determine-escapableness-with-4-ways/description) |
 
 ### SQL
 
