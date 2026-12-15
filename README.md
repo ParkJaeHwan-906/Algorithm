@@ -8,6 +8,7 @@
 |------|-----------|------|
 | 1 | 아기 상어 2 | [BOJ 17086](https://www.acmicpc.net/problem/17086) |
 | 2 | K개의 벽 없애기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-remove-k-walls/description) |
+| 3 | 0 만들기 | [BOJ 7490](https://www.acmicpc.net/problem/7490) |
 
 ### SQL
 
