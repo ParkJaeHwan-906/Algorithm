@@ -11,6 +11,7 @@
 | 3 | 0 만들기 | [BOJ 7490](https://www.acmicpc.net/problem/7490) |
 | 4 | 4가지 연산을 이용하여 1 만들기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-make-one-using-four-operations/description) |
 | 5 | 배수 공사 | [BOJ 15817](https://www.acmicpc.net/problem/15817) |
+| 6 | 상한 귤 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-oranges-have-gone-bad/description) |
 
 ### SQL
 
