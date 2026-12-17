@@ -13,6 +13,7 @@
 | 5 | 배수 공사 | [BOJ 15817](https://www.acmicpc.net/problem/15817) |
 | 6 | 상한 귤 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-oranges-have-gone-bad/description) |
 | 7 | 코디의 향수 공방 | [CODETREE](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/perfume-workshop/description) |
+| 8 | 세 용액 | [BOJ 2473](https://www.acmicpc.net/problem/2473) |
 
 ### SQL
 
