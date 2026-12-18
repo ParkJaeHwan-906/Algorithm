@@ -17,6 +17,7 @@
 | 9 | 가계부 (Hard) | [BOJ 12837](https://www.acmicpc.net/problem/12837) |
 | 10 | 계단 오르기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-climbing-stairs/description) |
 | 11 | 피보나치 수 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-fibonacci-number/description) |
+| 12 | 징검다리2 | [HYUNDAI NGV](https://exam.hyundai-ngv.com/practice/6290) |
 
 ### SQL
 
