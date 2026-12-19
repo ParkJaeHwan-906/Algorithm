@@ -19,6 +19,7 @@
 | 11 | 피보나치 수 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-fibonacci-number/description) |
 | 12 | 징검다리2 | [HYUNDAI NGV](https://exam.hyundai-ngv.com/practice/6290) |
 | 13 | 사각형 채우기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-rectangle-fill/description) |
+| 14 | 사각형 채우기 3 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-rectangle-fill-3/description) |
 
 ### SQL
 
