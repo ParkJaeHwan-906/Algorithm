@@ -1,30 +1,26 @@
 # 알고리즘 풀이
 
-## 📅 12월 문제 목록
+## 📅 2026년 12월 문제 목록
 
-### ✅ 1주차
+### ✅ 2주차
 
 | 번호 | 문제 이름 | 링크 |
 |------|-----------|------|
-| 1 | 불우이웃돕기 | [BOJ 1414](https://www.acmicpc.net/problem/1414) |
-| 2 | K번 최댓값으로 이동하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-move-to-max-k-times/description) |
-| 3 | 돌 잘 치우기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-clear-stones-well/description) |
-| 4 | 내려가기 | [BOJ 2096](https://www.acmicpc.net/problem/2096) |
-| 5 | 세 수의 합 | [BOJ 2295](https://www.acmicpc.net/problem/2295) |
-| 6 | 빙하 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-glacier/submissions) |
-| 7 | 스도쿠 | [BOJ 2580](https://www.acmicpc.net/problem/2580) |
-| 8 | 우리는 하나 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-we-are-the-one/description) |
-| 9 | 전구 | [BOJ 2550](https://www.acmicpc.net/problem/2550) |
-| 10 | 최소 경로로 탈출하기 | [CODETREE](http://codetree.ai/ko/trails/complete/curated-cards/intro-escape-with-min-distance/introduction) |
-| 11 | 파일 합치기 3 | [BOJ 13975](https://www.acmicpc.net/problem/13975) |
-| 12 | 나이트 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-knight-movements/description) |
-| 13 | 기타 레슨 | [BOJ 2343](https://www.acmicpc.net/problem/2343) |
-| 14 | 비를 피하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-stay-out-of-rain/description) |
-| 15 | 시로코와 은행털기 | [BOJ 26607](https://www.acmicpc.net/problem/26607) |
-| 16 | 장난감 조립 | [BOJ 2637](https://www.acmicpc.net/problem/2637) |
-| 17 | 휴게소 세우기 | [BOJ 1477](https://www.acmicpc.net/problem/1477) |
-| 18 | 갈 수 있는 곳들 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-places-can-go/description) |
-| 19 | 네 방향 탈출 가능 여부 판별하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-determine-escapableness-with-4-ways/description) |
+| 1 | 아기 상어 2 | [BOJ 17086](https://www.acmicpc.net/problem/17086) |
+| 2 | K개의 벽 없애기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-remove-k-walls/description) |
+| 3 | 0 만들기 | [BOJ 7490](https://www.acmicpc.net/problem/7490) |
+| 4 | 4가지 연산을 이용하여 1 만들기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-make-one-using-four-operations/description) |
+| 5 | 배수 공사 | [BOJ 15817](https://www.acmicpc.net/problem/15817) |
+| 6 | 상한 귤 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-oranges-have-gone-bad/description) |
+| 7 | 코디의 향수 공방 | [CODETREE](https://www.codetree.ai/ko/frequent-problems/samsung-sw/problems/perfume-workshop/description) |
+| 8 | 세 용액 | [BOJ 2473](https://www.acmicpc.net/problem/2473) |
+| 9 | 가계부 (Hard) | [BOJ 12837](https://www.acmicpc.net/problem/12837) |
+| 10 | 계단 오르기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-climbing-stairs/description) |
+| 11 | 피보나치 수 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-fibonacci-number/description) |
+| 12 | 징검다리2 | [HYUNDAI NGV](https://exam.hyundai-ngv.com/practice/6290) |
+| 13 | 사각형 채우기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-rectangle-fill/description) |
+| 14 | 사각형 채우기 3 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-rectangle-fill-3/description) |
+| 15 | 외판원 순회 2 | [BOJ 10971](https://www.acmicpc.net/problem/10971) |
 
 ### SQL
 
@@ -50,6 +46,8 @@
 </details>
 
 ### 📅 지난 스터디 기록
+
+## 2025년
 <details>
 <summary>🔽 2025.12월 </summary>
 
@@ -75,6 +73,8 @@
 ---
 
 </details>
+## 2026년
+
 <details>
 <summary>🔽 2026.01월 </summary>
 
@@ -970,5 +970,34 @@
 | 14 | 마을 구분하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-seperate-village/description) |
 | 15 | 안전 지대 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-comfort-zone) |
 | 16 | 뿌요뿌요 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-puyo-puyo/description) |
+
+</details>
+
+<details>
+<summary>🔽 2026.12월 </summary>
+
+### ✅ 1주차
+
+| 번호 | 문제 이름 | 링크 |
+|------|-----------|------|
+| 1 | 불우이웃돕기 | [BOJ 1414](https://www.acmicpc.net/problem/1414) |
+| 2 | K번 최댓값으로 이동하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-move-to-max-k-times/description) |
+| 3 | 돌 잘 치우기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-clear-stones-well/description) |
+| 4 | 내려가기 | [BOJ 2096](https://www.acmicpc.net/problem/2096) |
+| 5 | 세 수의 합 | [BOJ 2295](https://www.acmicpc.net/problem/2295) |
+| 6 | 빙하 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-glacier/submissions) |
+| 7 | 스도쿠 | [BOJ 2580](https://www.acmicpc.net/problem/2580) |
+| 8 | 우리는 하나 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/test-we-are-the-one/description) |
+| 9 | 전구 | [BOJ 2550](https://www.acmicpc.net/problem/2550) |
+| 10 | 최소 경로로 탈출하기 | [CODETREE](http://codetree.ai/ko/trails/complete/curated-cards/intro-escape-with-min-distance/introduction) |
+| 11 | 파일 합치기 3 | [BOJ 13975](https://www.acmicpc.net/problem/13975) |
+| 12 | 나이트 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-knight-movements/description) |
+| 13 | 기타 레슨 | [BOJ 2343](https://www.acmicpc.net/problem/2343) |
+| 14 | 비를 피하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-stay-out-of-rain/description) |
+| 15 | 시로코와 은행털기 | [BOJ 26607](https://www.acmicpc.net/problem/26607) |
+| 16 | 장난감 조립 | [BOJ 2637](https://www.acmicpc.net/problem/2637) |
+| 17 | 휴게소 세우기 | [BOJ 1477](https://www.acmicpc.net/problem/1477) |
+| 18 | 갈 수 있는 곳들 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-places-can-go/description) |
+| 19 | 네 방향 탈출 가능 여부 판별하기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/intro-determine-escapableness-with-4-ways/description) |
 
 </details>
