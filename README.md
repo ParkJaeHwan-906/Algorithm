@@ -21,6 +21,13 @@
 | 13 | 사각형 채우기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-rectangle-fill/description) |
 | 14 | 사각형 채우기 3 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-rectangle-fill-3/description) |
 | 15 | 외판원 순회 2 | [BOJ 10971](https://www.acmicpc.net/problem/10971) |
+| 16 | 가장 긴 증가하는 부분 수열 2 | [BOJ 12015](https://www.acmicpc.net/problem/12015) |
+| 17 | 동전 1 | [BOJ 2293](https://www.acmicpc.net/problem/2293) |
+| 18 | 동전 | [BOJ 9084](https://www.acmicpc.net/problem/9084) |
+| 19 | 동전 바꿔주기 | [BOJ 2624](https://www.acmicpc.net/problem/2624) |
+| 20 | 먹을 것인가 먹힐 것인가 | [BOJ 7795](https://www.acmicpc.net/problem/7795) |
+| 21 | 선분 위의 점 | [BOJ 11663](https://www.acmicpc.net/problem/11663) |
+| 22 | 평범한 배낭 2 | [BOJ 12920](https://www.acmicpc.net/problem/12920) |
 
 ### SQL
 
