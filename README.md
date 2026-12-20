@@ -28,6 +28,7 @@
 | 20 | 먹을 것인가 먹힐 것인가 | [BOJ 7795](https://www.acmicpc.net/problem/7795) |
 | 21 | 선분 위의 점 | [BOJ 11663](https://www.acmicpc.net/problem/11663) |
 | 22 | 평범한 배낭 2 | [BOJ 12920](https://www.acmicpc.net/problem/12920) |
+| 23 | 서로 다른 BST 개수 세기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-number-of-unique-bst/description) |
 
 ### SQL
 
