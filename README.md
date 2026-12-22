@@ -7,6 +7,7 @@
 | 번호 | 문제 이름 | 링크 |
 |------|-----------|------|
 | 1 | 텀 프로젝트 | [BOJ 9466](https://www.acmicpc.net/problem/9466) |
+| 2 | 반복수열 | [BOJ 2331](https://www.acmicpc.net/problem/2331) |
 
 ### SQL
 
