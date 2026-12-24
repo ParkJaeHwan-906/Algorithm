@@ -9,6 +9,7 @@
 | 1 | 텀 프로젝트 | [BOJ 9466](https://www.acmicpc.net/problem/9466) |
 | 2 | 반복수열 | [BOJ 2331](https://www.acmicpc.net/problem/2331) |
 | 3 | 장난감 조립 | [BOJ 2637](https://www.acmicpc.net/problem/2637) |
+| 4 | 왕위 계승 | [BOJ 5021](https://www.acmicpc.net/problem/5021) |
 
 ### SQL
 
