@@ -11,6 +11,7 @@
 | 3 | 장난감 조립 | [BOJ 2637](https://www.acmicpc.net/problem/2637) |
 | 4 | 왕위 계승 | [BOJ 5021](https://www.acmicpc.net/problem/5021) |
 | 5 | 내 선물을 받아줘 | [BOJ 15559](https://www.acmicpc.net/problem/15559) |
+| 6 | 사탕 게임 | [BOJ 3085](https://www.acmicpc.net/problem/3085) |
 
 ### SQL
 
