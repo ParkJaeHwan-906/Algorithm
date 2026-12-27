@@ -12,6 +12,8 @@
 | 4 | 왕위 계승 | [BOJ 5021](https://www.acmicpc.net/problem/5021) |
 | 5 | 내 선물을 받아줘 | [BOJ 15559](https://www.acmicpc.net/problem/15559) |
 | 6 | 사탕 게임 | [BOJ 3085](https://www.acmicpc.net/problem/3085) |
+| 7 | IPv6 | [BOJ 3107](https://www.acmicpc.net/problem/3107) |
+| 8 | 뒤에 있는 큰 수 찾기 | [PROGRAMMERS](https://school.programmers.co.kr/learn/courses/30/lessons/154539) |
 
 ### SQL
 
