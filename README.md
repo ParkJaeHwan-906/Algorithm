@@ -2,18 +2,11 @@
 
 ## 📅 2026년 12월 문제 목록
 
-### ✅ 3주차
+### ✅ 4주차
 
 | 번호 | 문제 이름 | 링크 |
 |------|-----------|------|
-| 1 | 텀 프로젝트 | [BOJ 9466](https://www.acmicpc.net/problem/9466) |
-| 2 | 반복수열 | [BOJ 2331](https://www.acmicpc.net/problem/2331) |
-| 3 | 장난감 조립 | [BOJ 2637](https://www.acmicpc.net/problem/2637) |
-| 4 | 왕위 계승 | [BOJ 5021](https://www.acmicpc.net/problem/5021) |
-| 5 | 내 선물을 받아줘 | [BOJ 15559](https://www.acmicpc.net/problem/15559) |
-| 6 | 사탕 게임 | [BOJ 3085](https://www.acmicpc.net/problem/3085) |
-| 7 | IPv6 | [BOJ 3107](https://www.acmicpc.net/problem/3107) |
-| 8 | 뒤에 있는 큰 수 찾기 | [PROGRAMMERS](https://school.programmers.co.kr/learn/courses/30/lessons/154539) |
+| 1 | 로봇 프로젝트 | [BOJ 3649](https://www.acmicpc.net/problem/3649) |
 
 ### SQL
 
@@ -1020,5 +1013,18 @@
 | 21 | 선분 위의 점 | [BOJ 11663](https://www.acmicpc.net/problem/11663) |
 | 22 | 평범한 배낭 2 | [BOJ 12920](https://www.acmicpc.net/problem/12920) |
 | 23 | 서로 다른 BST 개수 세기 | [CODETREE](https://www.codetree.ai/ko/trails/complete/curated-cards/challenge-number-of-unique-bst/description) |
+
+### ✅ 3주차
+
+| 번호 | 문제 이름 | 링크 |
+|------|-----------|------|
+| 1 | 텀 프로젝트 | [BOJ 9466](https://www.acmicpc.net/problem/9466) |
+| 2 | 반복수열 | [BOJ 2331](https://www.acmicpc.net/problem/2331) |
+| 3 | 장난감 조립 | [BOJ 2637](https://www.acmicpc.net/problem/2637) |
+| 4 | 왕위 계승 | [BOJ 5021](https://www.acmicpc.net/problem/5021) |
+| 5 | 내 선물을 받아줘 | [BOJ 15559](https://www.acmicpc.net/problem/15559) |
+| 6 | 사탕 게임 | [BOJ 3085](https://www.acmicpc.net/problem/3085) |
+| 7 | IPv6 | [BOJ 3107](https://www.acmicpc.net/problem/3107) |
+| 8 | 뒤에 있는 큰 수 찾기 | [PROGRAMMERS](https://school.programmers.co.kr/learn/courses/30/lessons/154539) |
 
 </details>
