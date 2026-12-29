@@ -7,6 +7,7 @@
 | 번호 | 문제 이름 | 링크 |
 |------|-----------|------|
 | 1 | 로봇 프로젝트 | [BOJ 3649](https://www.acmicpc.net/problem/3649) |
+| 2 | 사냥꾼 | [BOJ 8983](https://www.acmicpc.net/problem/8983) |
 
 ### SQL
 
