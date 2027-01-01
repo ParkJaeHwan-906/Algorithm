@@ -10,6 +10,7 @@
 | 2 | 사냥꾼 | [BOJ 8983](https://www.acmicpc.net/problem/8983) |
 | 3 | 어항 정리 | [BOJ 23291](https://www.acmicpc.net/problem/23291) |
 | 4 | 택배 | [BOJ 1719](https://www.acmicpc.net/problem/1719) |
+| 5 | 괄호 추가하기 | [BOJ 16637](https://www.acmicpc.net/problem/16637) |
 
 ### SQL
 
