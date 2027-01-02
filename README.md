@@ -11,6 +11,8 @@
 | 3 | 어항 정리 | [BOJ 23291](https://www.acmicpc.net/problem/23291) |
 | 4 | 택배 | [BOJ 1719](https://www.acmicpc.net/problem/1719) |
 | 5 | 괄호 추가하기 | [BOJ 16637](https://www.acmicpc.net/problem/16637) |
+| 6 | 뭉쳐야 산다 | [BOJ 28277](https://www.acmicpc.net/problem/28277) |
+| 7 | Number of Operations to Make Network Connected | [LEETCODE](https://leetcode.com/problems/number-of-operations-to-make-network-connected/) |
 
 ### SQL
 
